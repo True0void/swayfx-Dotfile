@@ -54,7 +54,7 @@ for_window [app_id="thunar"] opacity 0.85
 for_window [app_id="io.github.ilya_zlobintsev.LACT"] opacity 0.85
 
 #bord
-corner_radius 10
+#corner_radius 10
 shadows on
 
 
