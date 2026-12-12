@@ -13,7 +13,7 @@
 </p>
 
 
-s
+
 
 ##  Keybindings
 | Combo | Action |
